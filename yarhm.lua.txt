@@ -252,7 +252,7 @@ Converted["_YARHM"].Name = "YARHM"
 Converted["_YARHM"].Parent = game:GetService("CoreGui")
 
 Converted["_Open"].Font = Enum.Font.Gotham
-Converted["_Open"].Text = "Triple-click this region to open YARHM."
+Converted["_Open"].Text = "Triple-click this region to open ReBurn."
 Converted["_Open"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_Open"].TextScaled = true
 Converted["_Open"].TextSize = 14
@@ -754,7 +754,7 @@ Converted["_UIStroke5"].Parent = Converted["_Menu"]
 Converted["_UIGradient4"].Color = ColorSequence.new{
 	ColorSequenceKeypoint.new(0, Color3.fromRGB(53.00000064074993, 53.00000064074993, 53.00000064074993)),
 	ColorSequenceKeypoint.new(0.15224914252758026, Color3.fromRGB(50.69031357765198, 50.69031357765198, 50.69031357765198)),
-	ColorSequenceKeypoint.new(0.4723183512687683, Color3.fromRGB(255, 0, 4.000000236555934)),
+	ColorSequenceKeypoint.new(0.4723183512687683, Color3.fromRGB(0, 170, 255)),
 	ColorSequenceKeypoint.new(0.7577854990959167, Color3.fromRGB(50.13314567506313, 50.13314567506313, 50.13314567506313)),
 	ColorSequenceKeypoint.new(1, Color3.fromRGB(48.000000938773155, 48.000000938773155, 48.000000938773155))
 }
@@ -781,7 +781,7 @@ Converted["_HubCredits"].Name = "HubCredits"
 Converted["_HubCredits"].Parent = Converted["_Menu"]
 
 Converted["_HubDesc"].Font = Enum.Font.GothamBold
-Converted["_HubDesc"].Text = "yet another random hub menu"
+Converted["_HubDesc"].Text = "reburn hub menu"
 Converted["_HubDesc"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_HubDesc"].TextSize = 14
 Converted["_HubDesc"].TextWrapped = true
@@ -798,7 +798,7 @@ Converted["_HubDesc"].Parent = Converted["_Menu"]
 
 Converted["_HubName"].Font = Enum.Font.GothamBold
 Converted["_HubName"].RichText = true
-Converted["_HubName"].Text = "YARHM "
+Converted["_HubName"].Text = "ReBurn "
 Converted["_HubName"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_HubName"].TextScaled = true
 Converted["_HubName"].TextSize = 14
@@ -854,7 +854,7 @@ Converted["_Opener"].Name = "Opener"
 Converted["_Opener"].Parent = Converted["_CanvasGroup"]
 
 Converted["_TextLabel4"].Font = Enum.Font.GothamBold
-Converted["_TextLabel4"].Text = "Yet Another Random Hub Menu"
+Converted["_TextLabel4"].Text = "ReBurn Hub Menu"
 Converted["_TextLabel4"].TextColor3 = Color3.fromRGB(255, 69.00000348687172, 67.00000360608101)
 Converted["_TextLabel4"].TextScaled = true
 Converted["_TextLabel4"].TextSize = 14
@@ -964,7 +964,7 @@ Converted["_TextLabel6"].Size = UDim2.new(0, 200, 0, 50)
 Converted["_TextLabel6"].Parent = Converted["_Area1"]
 
 Converted["_TextLabel7"].Font = Enum.Font.GothamBold
-Converted["_TextLabel7"].Text = "YARHM"
+Converted["_TextLabel7"].Text = "ReBurn"
 Converted["_TextLabel7"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_TextLabel7"].TextScaled = true
 Converted["_TextLabel7"].TextSize = 14
@@ -1163,7 +1163,7 @@ Converted["_UICorner22"].CornerRadius = UDim.new(1, 0)
 Converted["_UICorner22"].Parent = Converted["_Toggler"]
 
 Converted["_ImageLabel1"].Image = "rbxassetid://10002373478"
-Converted["_ImageLabel1"].ImageColor3 = Color3.fromRGB(255, 0, 4.000000236555934)
+Converted["_ImageLabel1"].ImageColor3 = Color3.fromRGB(0, 170, 255)
 -- Converted["_ImageLabel1"].ImageContent = Content{SourceType=Uri, Uri=rbxassetid://10002373478}
 Converted["_ImageLabel1"].AnchorPoint = Vector2.new(0.5, 0.5)
 Converted["_ImageLabel1"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
@@ -1783,15 +1783,16 @@ do -- Routine Module: StarterGui.YARHM.FUNCTIONS
 		FUNCTIONSmodule.theme = {
 			font = Enum.Font.Montserrat,
 			textColor = Color3.fromRGB(255, 255, 255),
-			accentColor = Color3.fromRGB(197, 0, 0),
-			primaryColor = Color3.fromRGB(22, 22, 22),
-			secondaryColor = Color3.fromRGB(12, 12, 12),
+			accentColor = Color3.fromRGB(0, 170, 255),
+			primaryColor = Color3.fromRGB(15, 25, 45),
+			secondaryColor = Color3.fromRGB(10, 15, 30),
 		
-			backgroundColorCSQ = ColorSequence.new(Color3.fromRGB(36, 36, 36), Color3.fromRGB(68, 68, 68)),	
+			backgroundColorCSQ = ColorSequence.new(Color3.fromRGB(20, 35, 65), Color3.fromRGB(30, 55, 100)),
+	
 			strokeColorCSQ = ColorSequence.new{
 				ColorSequenceKeypoint.new(0, Color3.fromRGB(53.00000064074993, 53.00000064074993, 53.00000064074993)),
 				ColorSequenceKeypoint.new(0.15224914252758026, Color3.fromRGB(50.69031357765198, 50.69031357765198, 50.69031357765198)),
-				ColorSequenceKeypoint.new(0.4723183512687683, Color3.fromRGB(255, 0, 4.000000236555934)),
+				ColorSequenceKeypoint.new(0.4723183512687683, Color3.fromRGB(0, 170, 255)),
 				ColorSequenceKeypoint.new(0.7577854990959167, Color3.fromRGB(50.13314567506313, 50.13314567506313, 50.13314567506313)),
 				ColorSequenceKeypoint.new(1, Color3.fromRGB(48.000000938773155, 48.000000938773155, 48.000000938773155))
 			},
@@ -2857,15 +2858,15 @@ do -- Routine Module: StarterGui.YARHM.Theme
 			colors = {
 				font = Enum.Font.Montserrat,
 				textColor = Color3.fromRGB(255, 255, 255),
-				accentColor = Color3.fromRGB(197, 0, 0),
-				primaryColor = Color3.fromRGB(22, 22, 22),
-				secondaryColor = Color3.fromRGB(12, 12, 12),
+				accentColor = Color3.fromRGB(0, 170, 255),
+				primaryColor = Color3.fromRGB(15, 25, 45),
+				secondaryColor = Color3.fromRGB(10, 15, 30),
 		
-				backgroundColorCSQ = ColorSequence.new(Color3.fromRGB(36, 36, 36), Color3.fromRGB(68, 68, 68)),	
+				backgroundColorCSQ = ColorSequence.new(Color3.fromRGB(20, 35, 65), Color3.fromRGB(30, 55, 100)),	
 				strokeColorCSQ = ColorSequence.new{
 					ColorSequenceKeypoint.new(0, Color3.fromRGB(53.00000064074993, 53.00000064074993, 53.00000064074993)),
 					ColorSequenceKeypoint.new(0.15224914252758026, Color3.fromRGB(50.69031357765198, 50.69031357765198, 50.69031357765198)),
-					ColorSequenceKeypoint.new(0.4723183512687683, Color3.fromRGB(255, 0, 4.000000236555934)),
+					ColorSequenceKeypoint.new(0.4723183512687683, Color3.fromRGB(0, 170, 255)),
 					ColorSequenceKeypoint.new(0.7577854990959167, Color3.fromRGB(50.13314567506313, 50.13314567506313, 50.13314567506313)),
 					ColorSequenceKeypoint.new(1, Color3.fromRGB(48.000000938773155, 48.000000938773155, 48.000000938773155))
 				},
@@ -3531,7 +3532,6 @@ local function CEBY_routine() -- Routine: StarterGui.YARHM.Universal
 	
 	
 	local loopfovandws = false
-	local ctrlclicktp = false
 	local fov = 70
 	
 	local hidden = false
@@ -3646,43 +3646,7 @@ local function CEBY_routine() -- Routine: StarterGui.YARHM.Universal
 		end
 	end)
 	
-	local function getPlayerMouse()
-		local player = game:GetService("Players").LocalPlayer
-		if player then
-			return player:GetMouse()
-		end
-		return nil
-	end
-	
-	-- Function to cast a ray from the cursor to the furthest object
-	local function getRayHitPosition()
-		local mouse = getPlayerMouse()
-		if not mouse then
-			return nil
-		end
-	
-		local camera = workspace.CurrentCamera
-		local unitRay = camera:ScreenPointToRay(mouse.X, mouse.Y)
-		local ray = Ray.new(unitRay.Origin, unitRay.Direction * 1000) -- Adjust the range as needed
-	
-		local part, position = workspace:FindPartOnRay(ray, game:GetService("Players").LocalPlayer.Character)
-	
-		if part then
-			return position
-		else
-			return nil
-		end
-	end
-	
-	uis.InputBegan:Connect(function(inp, proc)
-		if proc then return end
-	
-		if uis:IsKeyDown(Enum.KeyCode.LeftControl) and inp.UserInputType == Enum.UserInputType.MouseButton1 and ctrlclicktp then
-			local ray = getRayHitPosition()
-			if not ray then fu.notification("Couldn't find a place to teleport to.") return end
-			game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart").CFrame = CFrame.new(ray)
-		end
-	end)
+
 	
 	if uis.AccelerometerEnabled then
 		uis.DeviceAccelerationChanged:Connect(function(acc)
@@ -3857,14 +3821,7 @@ local function CEBY_routine() -- Routine: StarterGui.YARHM.Universal
 	})
 	
 	
-	if uis.KeyboardEnabled and uis.MouseEnabled then
-		table.insert(module, {
-			Type = "Toggle",
-			Args = {"CTRL+Click Teleport", function(Self, state)
-				ctrlclicktp = state
-			end,}
-		})
-	end
+
 	
 	table.insert(module, {
 		Type = "Text",
@@ -4702,6 +4659,73 @@ local function Universal2_routine() -- Routine: StarterGui.YARHM.Universal 2.0
 	local jh = 7.2
 	local loopjp = false
 	
+	local noclipActive = false
+	local nocliploop = nil
+	local ctrlclicktp = false
+	
+	local function toggleNoclip(state)
+		noclipActive = state
+		if state then
+			if nocliploop then nocliploop:Disconnect() end
+			nocliploop = rs.Stepped:Connect(function()
+				if noclipActive and game.Players.LocalPlayer.Character then
+					for _, child in pairs(game.Players.LocalPlayer.Character:GetDescendants()) do
+						if child:IsA("BasePart") and child.CanCollide then
+							child.CanCollide = false
+						end
+					end
+				end
+			end)
+			fu.notification("Noclip activated! (Press N to toggle)")
+		else
+			noclipActive = false
+			if nocliploop then
+				nocliploop:Disconnect()
+				nocliploop = nil
+			end
+			fu.notification("Noclip deactivated.")
+		end
+	end
+
+	local function getPlayerMouse()
+		local player = game:GetService("Players").LocalPlayer
+		if player then
+			return player:GetMouse()
+		end
+		return nil
+	end
+	
+	local function getRayHitPosition()
+		local mouse = getPlayerMouse()
+		if not mouse then
+			return nil
+		end
+	
+		local camera = workspace.CurrentCamera
+		local unitRay = camera:ScreenPointToRay(mouse.X, mouse.Y)
+		local ray = Ray.new(unitRay.Origin, unitRay.Direction * 1000)
+	
+		local part, position = workspace:FindPartOnRay(ray, game:GetService("Players").LocalPlayer.Character)
+	
+		if part then
+			return position
+		else
+			return nil
+		end
+	end
+
+	uis.InputBegan:Connect(function(inp, proc)
+		if proc then return end
+		if inp.KeyCode == Enum.KeyCode.N then
+			toggleNoclip(not noclipActive)
+		end
+		if uis:IsKeyDown(Enum.KeyCode.LeftControl) and inp.UserInputType == Enum.UserInputType.MouseButton1 and ctrlclicktp then
+			local ray = getRayHitPosition()
+			if not ray then fu.notification("Couldn't find a place to teleport to.") return end
+			game.Players.LocalPlayer.Character:WaitForChild("HumanoidRootPart").CFrame = CFrame.new(ray)
+		end
+	end)
+	
 	task.spawn(function()
 		rs.RenderStepped:Connect(function()
 			if loopws then
@@ -4749,6 +4773,13 @@ local function Universal2_routine() -- Routine: StarterGui.YARHM.Universal 2.0
 		Type = "Range",
 		Args = {"Fly speed", 50, 350, 10, function(Self, spd)
 			flyutility:SetMaxSpeed(spd)
+		end}
+	})
+	
+	table.insert(module, {
+		Type = "Toggle",
+		Args = {"Noclip (Press N)", function(Self, state)
+			toggleNoclip(state)
 		end}
 	})
 	
@@ -4809,6 +4840,15 @@ local function Universal2_routine() -- Routine: StarterGui.YARHM.Universal 2.0
 			loopws = state
 		end,}
 	})
+	
+	if uis.KeyboardEnabled and uis.MouseEnabled then
+		table.insert(module, {
+			Type = "Toggle",
+			Args = {"CTRL+Click Teleport", function(Self, state)
+				ctrlclicktp = state
+			end,}
+		})
+	end
 	
 	table.insert(module, {
 		Type = "Text",
